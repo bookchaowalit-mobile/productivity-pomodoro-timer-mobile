@@ -11,3 +11,8 @@ local.properties
 *.apk
 *.aab
 build/
+
+# environment files
+.env
+.env.*
+!.env.example
